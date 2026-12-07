@@ -1,0 +1,11 @@
+{
+  "project_title": "中国古代冕服十二章纹知识库",
+  "research_focus": "视觉与服饰设计研究",
+  "source_count": 16,
+  "entity_count": 76,
+  "relation_count": 104,
+  "configuration_records": 5,
+  "core_motifs": 12,
+  "generated_on": "2026-12-07",
+  "note": "本次GitHub发布先提交可由连接器安全写入的UTF-8文本数据；原始DOCX/PNG二进制附件尚未上传。"
+}
