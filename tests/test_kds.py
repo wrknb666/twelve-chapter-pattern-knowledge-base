@@ -42,12 +42,13 @@ class KdsBaselineTests(unittest.TestCase):
             (root / "kds" / "prompts").mkdir(parents=True)
             (root / "kds" / "rules").mkdir(parents=True)
             (root / "processing").mkdir()
+            newline = chr(10)
             (root / "data" / "sources.csv").write_text(
-                "source_id,title,url\\nS04,测试来源,https://example.org/source\\n",
+                "source_id,title,url" + newline + "S04,测试来源,https://example.org/source" + newline,
                 encoding="utf-8",
             )
             (root / "kds" / "prompts" / "distill_source.md").write_text(
-                "来源 {{SOURCE_ID}}：{{SOURCE_TITLE}}\\n{{SOURCE_URL}}\\n{{SOURCE_TEXT}}",
+                "来源 {{SOURCE_ID}}：{{SOURCE_TITLE}}" + newline + "{{SOURCE_URL}}" + newline + "{{SOURCE_TEXT}}",
                 encoding="utf-8",
             )
             (root / "kds" / "rules" / "taxonomy.json").write_text(
