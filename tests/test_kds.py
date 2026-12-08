@@ -26,6 +26,14 @@ class KdsBaselineTests(unittest.TestCase):
         result = validate_dataset(ROOT, strict_evidence=True)
         self.assertTrue(any("Strict evidence gate failed" in item for item in result["errors"]))
 
+    def test_rule_files_are_valid(self):
+        taxonomy = json.loads((ROOT / "kds" / "rules" / "taxonomy.json").read_text(encoding="utf-8"))
+        predicates = json.loads((ROOT / "kds" / "rules" / "predicates.json").read_text(encoding="utf-8"))
+        schema = json.loads((ROOT / "kds" / "schemas" / "distillation_batch.schema.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(taxonomy["entity_types"]), 9)
+        self.assertGreaterEqual(len(predicates["predicates"]), 13)
+        self.assertIn("items", schema["properties"])
+
     def test_graph_export(self):
         with tempfile.TemporaryDirectory() as temp:
             graph = build_graph(ROOT, Path(temp))
