@@ -48,10 +48,9 @@ def import_batch(input_path: Path, root: Path = ROOT) -> list[dict[str, Any]]:
     if source_id not in source_ids:
         raise ValueError(f"Unknown source_id in batch: {source_id}")
 
-    allowed_types = {
-        "核心纹样", "象征概念", "历史阶段", "历史阶段子节点", "服饰实体",
-        "视觉/设计概念", "研究问题", "文献/图像来源", "分类",
-    }
+    taxonomy_path = root / "kds" / "rules" / "taxonomy.json"
+    taxonomy = json.loads(taxonomy_path.read_text(encoding="utf-8"))
+    allowed_types = {item["value"] for item in taxonomy["entity_types"]}
     inbox = root / "processing" / "candidates.jsonl"
     inbox.parent.mkdir(parents=True, exist_ok=True)
     existing_ids: set[str] = set()
