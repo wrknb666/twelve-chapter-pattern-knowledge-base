@@ -72,3 +72,10 @@ python -m kds graph
 - `kds/docs/kds_data_model.md`：数据字段与证据审核边界。
 
 严格证据门禁：`python -m kds validate --strict-evidence`。在待核证据全部完成前，该命令应报告未通过。
+
+
+## S04真实文献蒸馏实验
+
+已基于故宫博物院S04《十二章》词条完成第一轮AI预审案例：15条候选、10个拟新增实体、12条拟新增关系。实验报告见 `processing/experiments/S04_case_report.md`；完整提示包、候选批次、证据锚点和关系映射见 `processing/experiments/S04_case_bundle.json`；交互式候选图谱见 `graphs/s04_candidate_preview.html`。
+
+**审核边界：** 本轮候选状态为 `pending_human_review`，AI预审记录为 `ai_prechecked`，尚未获得人工终审。正式主图谱保持76个节点、104条关系；候选预览图为86个节点、116条关系。候选不得在人工批准前合并进正式数据表。
