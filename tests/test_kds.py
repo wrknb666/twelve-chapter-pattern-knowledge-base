@@ -5,6 +5,7 @@ from pathlib import Path
 
 from kds.core import ROOT, load_dataset, validate_dataset
 from kds.graph import build_graph
+from kds.distill import import_batch, prepare_prompt, record_review
 
 
 class KdsBaselineTests(unittest.TestCase):
@@ -33,6 +34,50 @@ class KdsBaselineTests(unittest.TestCase):
         self.assertEqual(len(taxonomy["entity_types"]), 9)
         self.assertGreaterEqual(len(predicates["predicates"]), 13)
         self.assertIn("items", schema["properties"])
+
+    def test_prepare_import_and_human_review_pipeline(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "data").mkdir()
+            (root / "kds" / "prompts").mkdir(parents=True)
+            (root / "kds" / "rules").mkdir(parents=True)
+            (root / "processing").mkdir()
+            (root / "data" / "sources.csv").write_text(
+                "source_id,title,url\\nS04,测试来源,https://example.org/source\\n",
+                encoding="utf-8",
+            )
+            (root / "kds" / "prompts" / "distill_source.md").write_text(
+                "来源 {{SOURCE_ID}}：{{SOURCE_TITLE}}\\n{{SOURCE_URL}}\\n{{SOURCE_TEXT}}",
+                encoding="utf-8",
+            )
+            (root / "kds" / "rules" / "taxonomy.json").write_text(
+                json.dumps({"entity_types": [{"value": "核心纹样"}]}, ensure_ascii=False),
+                encoding="utf-8",
+            )
+            source_text = root / "source.txt"
+            source_text.write_text("原文示例：十二章纹。", encoding="utf-8")
+            prompt = root / "processing" / "prompt.md"
+            prepare_prompt("S04", source_text, prompt, root)
+            self.assertIn("测试来源", prompt.read_text(encoding="utf-8"))
+            batch = root / "batch.json"
+            batch.write_text(json.dumps({
+                "batch_id": "test-batch",
+                "source_id": "S04",
+                "items": [{
+                    "candidate_id": "CAND-TEST-001",
+                    "entity_type": "核心纹样",
+                    "entity_name": "十二章纹",
+                    "claim_text": "来源明确提及十二章纹。",
+                    "source_span": "第1段",
+                    "original_quote": "十二章纹",
+                    "claim_type": "历史文本",
+                    "notes": ""
+                }]
+            }, ensure_ascii=False), encoding="utf-8")
+            imported = import_batch(batch, root)
+            self.assertEqual(imported[0]["review_status"], "pending_human_review")
+            log = record_review("CAND-TEST-001", "approved", "tester", "原文已核对", root)
+            self.assertIn("approved", log.read_text(encoding="utf-8"))
 
     def test_graph_export(self):
         with tempfile.TemporaryDirectory() as temp:
