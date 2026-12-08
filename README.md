@@ -34,3 +34,37 @@
 
 ## 版权
 馆藏图像与论文版权归原作者及机构所有。本仓库仅发布来源元数据、结构化索引和原创分析内容；未经许可不重新发布受版权保护的馆藏图像。
+
+## 知识蒸馏系统（KDS）
+
+本仓库已增加轻量级、可复现的知识蒸馏流程，遵循“AI 做语义、人做核验、脚本做机械”的分工。系统不自动把模型输出写入正式知识库。
+
+### 快速运行
+
+环境：Python 3.10+，仅使用标准库。
+
+```bash
+python -m kds stats
+python -m kds validate
+python -m unittest discover -s tests -v
+python -m kds graph
+```
+
+### 文献蒸馏流程
+
+1. 准备已获准使用的 UTF-8 文献文本。
+2. 运行 `python -m kds prepare --source-id S04 --input source.txt --output processing/inbox/S04_prompt.md` 生成模型无关的提示包。
+3. 将提示包交给 AI，要求按 `kds/schemas/distillation_batch.schema.json` 输出 JSON。
+4. 运行 `python -m kds import-batch --input batch.json`，候选进入待审池。
+5. 按 `kds/prompts/review_claim.md` 人工核验，再用 `python -m kds review` 记录审核决定。
+6. 人工确认后才将内容合并进正式实体/关系表，并重新校验和生成图谱。
+
+### 新增审核数据
+
+- `data/claims.csv`：将现有 104 条关系陈述转为待审核工作项。
+- `data/evidence.csv`：274 条 claim—source 证据关联记录。由于原关系表未提供逐条引文和精确定位，全部保持待核状态，不伪造引文或页码。
+- `graphs/graph.html`：自包含交互式知识图谱。
+- `kds/docs/kds_system_manual.md`：完整操作手册。
+- `kds/docs/kds_data_model.md`：数据字段与证据审核边界。
+
+严格证据门禁：`python -m kds validate --strict-evidence`。在待核证据全部完成前，该命令应报告未通过。
