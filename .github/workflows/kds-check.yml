@@ -6,12 +6,16 @@ on:
       - "data/**"
       - "kds/**"
       - "tests/**"
+      - "graphs/**"
+      - "manifest.json"
       - ".github/workflows/kds-check.yml"
   pull_request:
     paths:
       - "data/**"
       - "kds/**"
       - "tests/**"
+      - "graphs/**"
+      - "manifest.json"
       - ".github/workflows/kds-check.yml"
   workflow_dispatch:
 
@@ -32,8 +36,32 @@ jobs:
         run: python -m kds validate
       - name: Unit tests
         run: python -m unittest discover -s tests -v
+      - name: Check committed graph JavaScript
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          html = Path("graphs/graph.html").read_text(encoding="utf-8")
+          match = re.search(r"<script>(.*?)</script>", html, re.S)
+          if not match:
+              raise SystemExit("No inline graph script found")
+          Path("/tmp/kds-committed-graph.js").write_text(match.group(1), encoding="utf-8")
+          PY
+          node --check /tmp/kds-committed-graph.js
       - name: Build graph artifacts
         run: python -m kds graph
+      - name: Check generated graph JavaScript
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          html = Path("graphs/graph.html").read_text(encoding="utf-8")
+          match = re.search(r"<script>(.*?)</script>", html, re.S)
+          if not match:
+              raise SystemExit("No inline graph script found")
+          Path("/tmp/kds-generated-graph.js").write_text(match.group(1), encoding="utf-8")
+          PY
+          node --check /tmp/kds-generated-graph.js
       - name: Upload graph artifacts
         uses: actions/upload-artifact@v4
         with:
