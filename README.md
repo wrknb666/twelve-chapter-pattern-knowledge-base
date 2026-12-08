@@ -19,8 +19,12 @@
 - `data/configurations.csv`：历代衣裳章数配置
 - `data/knowledge_base.json`：完整结构化知识库
 - `docs/`：数据字典、方法与来源政策
-- `graphs/`：知识图谱（后续以 SVG 矢量图发布）
-- `report/`：完整研究报告文本版；Word 原件作为单独附件保留
+- `graphs/`：`graph.json` 机器可读图谱与 `graph.html` 交互式图谱页面
+- `report/`：研究报告文本版及课程提交说明
+- `kds/`：知识蒸馏系统代码、规则、提示词、数据模式与操作手册
+- `processing/`：AI 候选池与人工审核记录
+- `tests/`：自动化测试
+- `.github/workflows/kds-check.yml`：GitHub Actions 自动校验
 
 ## 证据与使用原则
 1. 区分经典文本、后世注释、博物馆解释、学术研究与现代设计分析。
