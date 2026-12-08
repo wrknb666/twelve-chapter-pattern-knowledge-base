@@ -7,5 +7,14 @@
   "configuration_records": 5,
   "core_motifs": 12,
   "generated_on": "2026-12-07",
-  "note": "本次GitHub发布先提交可由连接器安全写入的UTF-8文本数据；原始DOCX/PNG二进制附件尚未上传。"
+  "note": "KDS 0.1.0 已加入；claim/evidence 由现有关系记录展开，所有缺少逐条原文定位的证据均保持待核，不代表完成历史事实核验。",
+  "kds_version": "0.1.0",
+  "claim_count": 104,
+  "evidence_record_count": 274,
+  "evidence_review_status": "pending_locator_review",
+  "system_entrypoint": "python -m kds",
+  "system_manual": "kds/docs/kds_system_manual.md",
+  "graph_html": "graphs/graph.html",
+  "graph_json": "graphs/graph.json",
+  "public_repository": true
 }
