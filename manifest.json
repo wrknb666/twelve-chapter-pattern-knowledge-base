@@ -16,5 +16,7 @@
   "system_manual": "kds/docs/kds_system_manual.md",
   "graph_html": "graphs/graph.html",
   "graph_json": "graphs/graph.json",
-  "public_repository": true
+  "public_repository": true,
+  "kds_updated_on": "2026-12-08",
+  "kds_ci_status": "passing"
 }
