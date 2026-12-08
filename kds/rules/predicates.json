@@ -2,23 +2,105 @@
   "schema_version": "1.0",
   "scope": "从当前十二章纹知识库已有关系类型整理而来；新增关系必须先人工评审。",
   "predicates": [
-    {"value":"归类于","kind":"project_taxonomy","historical_fact":false,"note":"项目分析分类，不代表古代制度原文。"},
-    {"value":"象征/寓意","kind":"interpretation","historical_fact":false,"note":"必须标明解释者、来源和时代语境。"},
-    {"value":"视觉转译方向","kind":"design_analysis","historical_fact":false,"note":"现代设计分析，不是历史图样复原。"},
-    {"value":"证据关联","kind":"source_pointer","historical_fact":false,"note":"只表示来源关联，不自动证明陈述成立。"},
-    {"value":"阶段证据","kind":"source_pointer","historical_fact":false,"note":"来源对历史阶段的支持关系，需核对具体陈述。"},
-    {"value":"历史应用阶段","kind":"historical_context","historical_fact":true,"note":"须有具体史料或馆藏证据。"},
-    {"value":"洪武/嘉靖定制分配至","kind":"historical_configuration","historical_fact":true,"note":"只按来源明确记载建立，不外推未记载章纹。"},
-    {"value":"清代朝服分配至","kind":"historical_configuration","historical_fact":true,"note":"区分朝服、吉服、龙袍及不同实物。"},
-    {"value":"争议证据","kind":"dispute","historical_fact":false,"note":"并列异说，不自动裁决。"},
-    {"value":"方法依据","kind":"design_method_source","historical_fact":false,"note":"现代设计方法与论文来源关联。"},
-    {"value":"阶段比较/演变线索","kind":"research_synthesis","historical_fact":false,"note":"表示研究比较线索，不等于单线、连续的历史演变。"},
-    {"value":"衣章数配置","kind":"historical_configuration","historical_fact":true,"note":"上衣章数；必须绑定明确制度节点和来源。"},
-    {"value":"裳章数配置","kind":"historical_configuration","historical_fact":true,"note":"下裳章数；必须绑定明确制度节点和来源。"}
+    {
+      "value": "归类于",
+      "kind": "project_taxonomy",
+      "historical_fact": false,
+      "note": "项目分析分类，不代表古代制度原文。"
+    },
+    {
+      "value": "象征/寓意",
+      "kind": "interpretation",
+      "historical_fact": false,
+      "note": "必须标明解释者、来源和时代语境。"
+    },
+    {
+      "value": "视觉转译方向",
+      "kind": "design_analysis",
+      "historical_fact": false,
+      "note": "现代设计分析，不是历史图样复原。"
+    },
+    {
+      "value": "证据关联",
+      "kind": "source_pointer",
+      "historical_fact": false,
+      "note": "只表示来源关联，不自动证明陈述成立。"
+    },
+    {
+      "value": "阶段证据",
+      "kind": "source_pointer",
+      "historical_fact": false,
+      "note": "来源对历史阶段的支持关系，需核对具体陈述。"
+    },
+    {
+      "value": "历史应用阶段",
+      "kind": "historical_context",
+      "historical_fact": true,
+      "note": "须有具体史料或馆藏证据。"
+    },
+    {
+      "value": "洪武/嘉靖定制分配至",
+      "kind": "historical_configuration",
+      "historical_fact": true,
+      "note": "只按来源明确记载建立，不外推未记载章纹。"
+    },
+    {
+      "value": "清代朝服分配至",
+      "kind": "historical_configuration",
+      "historical_fact": true,
+      "note": "区分朝服、吉服、龙袍及不同实物。"
+    },
+    {
+      "value": "争议证据",
+      "kind": "dispute",
+      "historical_fact": false,
+      "note": "并列异说，不自动裁决。"
+    },
+    {
+      "value": "方法依据",
+      "kind": "design_method_source",
+      "historical_fact": false,
+      "note": "现代设计方法与论文来源关联。"
+    },
+    {
+      "value": "阶段比较/演变线索",
+      "kind": "research_synthesis",
+      "historical_fact": false,
+      "note": "表示研究比较线索，不等于单线、连续的历史演变。"
+    },
+    {
+      "value": "衣章数配置",
+      "kind": "historical_configuration",
+      "historical_fact": true,
+      "note": "上衣章数；必须绑定明确制度节点和来源。"
+    },
+    {
+      "value": "裳章数配置",
+      "kind": "historical_configuration",
+      "historical_fact": true,
+      "note": "下裳章数；必须绑定明确制度节点和来源。"
+    },
+    {
+      "value": "清代衣裳配置概述",
+      "kind": "historical_configuration",
+      "historical_fact": true,
+      "note": "仅记录S04词条对清代衣、裳配置的概述；保留“一般”限定，不外推至所有服类或传世实物。"
+    },
+    {
+      "value": "馆方概述",
+      "kind": "source_attributed_statement",
+      "historical_fact": false,
+      "note": "仅表示馆方词条作出该表述，不等于该表述已由独立史料证实。"
+    }
   ],
   "relation_gate": {
     "default_status": "pending_review",
-    "approval_requires": ["明确主语与宾语", "谓词符合两端实体含义", "原文或可靠来源支持", "人工审核记录"],
+    "approval_requires": [
+      "明确主语与宾语",
+      "谓词符合两端实体含义",
+      "原文或可靠来源支持",
+      "人工审核记录"
+    ],
     "prohibited_shortcut": "不得因语义相似、存在引注或图谱连线而自动认定关系成立。"
   }
 }
