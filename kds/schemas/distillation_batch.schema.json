@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Twelve Chapter Pattern KDS Distillation Batch",
+  "type": "object",
+  "required": ["batch_id", "source_id", "items"],
+  "properties": {
+    "batch_id": {"type": "string", "minLength": 1},
+    "source_id": {"type": "string", "pattern": "^S[0-9]{2}$"},
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["candidate_id", "entity_type", "entity_name", "claim_text", "source_span", "original_quote", "claim_type"],
+        "properties": {
+          "candidate_id": {"type": "string", "minLength": 1},
+          "entity_type": {"type": "string"},
+          "entity_name": {"type": "string", "minLength": 1},
+          "claim_text": {"type": "string", "minLength": 1},
+          "source_span": {"type": "string", "minLength": 1},
+          "original_quote": {"type": "string", "minLength": 1},
+          "claim_type": {"type": "string", "minLength": 1},
+          "notes": {"type": "string"}
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": false
+}
