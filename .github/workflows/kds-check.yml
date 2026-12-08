@@ -62,6 +62,19 @@ jobs:
           Path("/tmp/kds-generated-graph.js").write_text(match.group(1), encoding="utf-8")
           PY
           node --check /tmp/kds-generated-graph.js
+
+      - name: Check S04 candidate preview JavaScript
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          html = Path("graphs/s04_candidate_preview.html").read_text(encoding="utf-8")
+          match = re.search(r"<script>(.*?)</script>", html, re.S)
+          if not match:
+              raise SystemExit("No inline S04 preview graph script found")
+          Path("/tmp/kds-s04-preview.js").write_text(match.group(1), encoding="utf-8")
+          PY
+          node --check /tmp/kds-s04-preview.js
       - name: Upload graph artifacts
         uses: actions/upload-artifact@v4
         with:
@@ -69,3 +82,5 @@ jobs:
           path: |
             graphs/graph.json
             graphs/graph.html
+            graphs/s04_candidate_preview.json
+            graphs/s04_candidate_preview.html
