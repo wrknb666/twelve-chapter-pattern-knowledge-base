@@ -1,0 +1,889 @@
+{
+  "experiment_id": "BATCH-S04-20261208-01",
+  "source": {
+    "source_id": "S04",
+    "title": "十二章",
+    "author": "故宫博物院",
+    "source_type": "博物馆知识词条",
+    "url": "https://www.dpm.org.cn/lemmas/241316.html",
+    "accessed_date": "2026-12-08",
+    "locator_policy": "网页无纸本页码，按词条正文语义句定位。"
+  },
+  "source_excerpt": "来源：故宫博物院《十二章》词条\nURL：https://www.dpm.org.cn/lemmas/241316.html\n定位：词条正文；网页无纸本页码，按正文语义句定位。\n短引文锚点（均需回到网页上下文核对）：\n日、月、星辰：照临昭明\n山：能兴云雨；龙：善变化；华虫：文章和耿介；宗彝：威猛和忠孝\n藻：其文；火：炎上；粉：洁白；米：滋养；黼：能决断；黻：善恶相背\n清代衣裳配置句：在衣；在裳\n等级使用句：九章、七章、五章、三章\n起源叙述：舜禹时代\n说明：以上为定位用短引文锚点，不替代网页整句；不得据此扩展到其他朝代、具体服类或未经核验的实物。",
+  "prompt_package": "# S04文献知识蒸馏提示包\n\n来源编号：S04\n来源标题：十二章\n来源机构：故宫博物院\n来源类型：博物馆知识词条\n来源链接：https://www.dpm.org.cn/lemmas/241316.html\n\n## 提取规则\n1. 只提取来源明确支持的陈述；不得补造页码、行号或原文。\n2. 每条候选须保留网页语义定位与短引文锚点。\n3. 区分馆方解释、制度概述和传说性起源叙述。\n4. “一般”必须保留，不得外推至所有朝代、服类或实物。\n5. 只列出来源明确给出的章数，不补写官阶与章数对应表。\n6. 所有候选先进入待审池；AI预审不等于人工批准。\n\n## 本次原文定位摘录\n来源：故宫博物院《十二章》词条\nURL：https://www.dpm.org.cn/lemmas/241316.html\n定位：词条正文；网页无纸本页码，按正文语义句定位。\n短引文锚点（均需回到网页上下文核对）：\n日、月、星辰：照临昭明\n山：能兴云雨；龙：善变化；华虫：文章和耿介；宗彝：威猛和忠孝\n藻：其文；火：炎上；粉：洁白；米：滋养；黼：能决断；黻：善恶相背\n清代衣裳配置句：在衣；在裳\n等级使用句：九章、七章、五章、三章\n起源叙述：舜禹时代\n说明：以上为定位用短引文锚点，不替代网页整句；不得据此扩展到其他朝代、具体服类或未经核验的实物。\n\n## 输出要求\n按仓库的 distillation_batch.schema.json 输出合法JSON，字段包括 candidate_id、entity_type、entity_name、claim_text、source_span、original_quote、claim_type、notes。不得把短引文锚点当作脱离上下文的完整句子。\n",
+  "batch": {
+    "batch_id": "BATCH-S04-20261208-01",
+    "source_id": "S04",
+    "items": [
+      {
+        "candidate_id": "CAND-S04-001",
+        "entity_type": "象征概念",
+        "entity_name": "照临昭明（对应日、月、星辰）",
+        "claim_text": "S04词条将日、月、星辰共同解释为“照临昭明”。",
+        "source_span": "词条正文：象征意义句（网页无页码）",
+        "original_quote": "照临昭明",
+        "claim_type": "馆方解释",
+        "notes": "三个天象章共用同一解释，不拆成三种不同寓意。"
+      },
+      {
+        "candidate_id": "CAND-S04-002",
+        "entity_type": "象征概念",
+        "entity_name": "能兴云雨",
+        "claim_text": "S04词条将山的象征意义表述为“能兴云雨”。",
+        "source_span": "词条正文：象征意义句（网页无页码）",
+        "original_quote": "能兴云雨",
+        "claim_type": "馆方解释",
+        "notes": "不扩写为“泽被万物”等原文未出现的词。"
+      },
+      {
+        "candidate_id": "CAND-S04-003",
+        "entity_type": "象征概念",
+        "entity_name": "善变化",
+        "claim_text": "S04词条将龙的象征意义表述为“善变化”。",
+        "source_span": "词条正文：象征意义句（网页无页码）",
+        "original_quote": "善变化",
+        "claim_type": "馆方解释",
+        "notes": "不额外加入“显王者之德”等未出现在S04原句中的内容。"
+      },
+      {
+        "candidate_id": "CAND-S04-004",
+        "entity_type": "象征概念",
+        "entity_name": "文章和耿介",
+        "claim_text": "S04词条将华虫的象征意义表述为“文章和耿介”。",
+        "source_span": "词条正文：象征意义句（网页无页码）",
+        "original_quote": "文章和耿介",
+        "claim_type": "馆方解释",
+        "notes": "不额外加入“文明”等S04原句未出现的词。"
+      },
+      {
+        "candidate_id": "CAND-S04-005",
+        "entity_type": "象征概念",
+        "entity_name": "威猛和忠孝",
+        "claim_text": "S04词条将宗彝的象征意义表述为“威猛和忠孝”。",
+        "source_span": "词条正文：象征意义句（网页无页码）",
+        "original_quote": "威猛和忠孝",
+        "claim_type": "馆方解释",
+        "notes": "保留馆方解释口径，不视为所有时期的唯一解释。"
+      },
+      {
+        "candidate_id": "CAND-S04-006",
+        "entity_type": "象征概念",
+        "entity_name": "文（藻章）",
+        "claim_text": "S04词条称藻“取其文”。",
+        "source_span": "词条正文：象征意义句（网页无页码）",
+        "original_quote": "其文",
+        "claim_type": "馆方解释",
+        "notes": "此处没有出现“清洁”或“文德日新”；扩展解释须另据来源。"
+      },
+      {
+        "candidate_id": "CAND-S04-007",
+        "entity_type": "象征概念",
+        "entity_name": "炎上",
+        "claim_text": "S04词条称火“取炎上”。",
+        "source_span": "词条正文：象征意义句（网页无页码）",
+        "original_quote": "炎上",
+        "claim_type": "馆方解释",
+        "notes": "不把其他来源的扩展解释自动并入S04。"
+      },
+      {
+        "candidate_id": "CAND-S04-008",
+        "entity_type": "象征概念",
+        "entity_name": "洁白（粉）",
+        "claim_text": "S04词条将粉米中的“粉”解释为“洁白”。",
+        "source_span": "词条正文：象征意义句（网页无页码）",
+        "original_quote": "洁白",
+        "claim_type": "馆方解释",
+        "notes": "只对应“粉”，与“米”的解释分开记录。"
+      },
+      {
+        "candidate_id": "CAND-S04-009",
+        "entity_type": "象征概念",
+        "entity_name": "滋养（米）",
+        "claim_text": "S04词条将粉米中的“米”解释为“滋养”。",
+        "source_span": "词条正文：象征意义句（网页无页码）",
+        "original_quote": "滋养",
+        "claim_type": "馆方解释",
+        "notes": "只对应“米”，与“粉”的解释分开记录。"
+      },
+      {
+        "candidate_id": "CAND-S04-010",
+        "entity_type": "象征概念",
+        "entity_name": "决断（黼章）",
+        "claim_text": "S04词条将黼的象征意义表述为“能决断”。",
+        "source_span": "词条正文：象征意义句（网页无页码）",
+        "original_quote": "能决断",
+        "claim_type": "馆方解释",
+        "notes": "保留“能决断”的来源措辞。"
+      },
+      {
+        "candidate_id": "CAND-S04-011",
+        "entity_type": "象征概念",
+        "entity_name": "善恶相背（黻章）",
+        "claim_text": "S04词条将黻的象征意义表述为“善恶相背”。",
+        "source_span": "词条正文：象征意义句（网页无页码）",
+        "original_quote": "善恶相背",
+        "claim_type": "馆方解释",
+        "notes": "不直接替换为“背恶向善”或“辨别善恶”。"
+      },
+      {
+        "candidate_id": "CAND-S04-012",
+        "entity_type": "服饰实体",
+        "entity_name": "上衣（衣）",
+        "claim_text": "S04词条对清代章纹配置的概述提及部分章纹“在衣”。",
+        "source_span": "词条正文：清代衣裳配置句（网页无页码）",
+        "original_quote": "在衣",
+        "claim_type": "馆方概述",
+        "notes": "短引文为定位锚点，须结合完整句阅读；不据此外推具体服类或全部章纹清单。"
+      },
+      {
+        "candidate_id": "CAND-S04-013",
+        "entity_type": "服饰实体",
+        "entity_name": "下裳（裳）",
+        "claim_text": "S04词条对清代章纹配置的概述提及部分章纹“在裳”。",
+        "source_span": "词条正文：清代衣裳配置句（网页无页码）",
+        "original_quote": "在裳",
+        "claim_type": "馆方概述",
+        "notes": "短引文为定位锚点，须结合完整句阅读；不据此外推具体服类或全部章纹清单。"
+      },
+      {
+        "candidate_id": "CAND-S04-014",
+        "entity_type": "研究问题",
+        "entity_name": "按等级使用不同章数",
+        "claim_text": "S04词条指出帝王以下公卿、诸侯、品官大臣依等级可使用九章、七章、五章、三章不等。",
+        "source_span": "词条正文：等级使用说明句（网页无页码）",
+        "original_quote": "九章、七章、五章、三章",
+        "claim_type": "馆方概述",
+        "notes": "词条没有列出各身份与具体章数的一一对应表，本条不补写对应关系。"
+      },
+      {
+        "candidate_id": "CAND-S04-015",
+        "entity_type": "研究问题",
+        "entity_name": "十二章起源的传说性叙述",
+        "claim_text": "S04词条将十二章起源概述为始于传说中的舜禹时代。",
+        "source_span": "词条正文：开头的起源说明句（网页无页码）",
+        "original_quote": "舜禹时代",
+        "claim_type": "馆方起源叙述",
+        "notes": "仅记录馆方词条的传说性起源表述，不据此断言实际起源年代。"
+      }
+    ]
+  },
+  "evidence_preview": [
+    {
+      "candidate_id": "CAND-S04-001",
+      "source_id": "S04",
+      "source_span": "词条正文：象征意义句（网页无页码）",
+      "original_quote": "照临昭明",
+      "claim_scope": "symbolic_interpretation",
+      "independence_group": "DPM_S04_241316",
+      "precheck_status": "ai_prechecked",
+      "review_note": "AI已对照来源定位与短引文锚点；仍待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-002",
+      "source_id": "S04",
+      "source_span": "词条正文：象征意义句（网页无页码）",
+      "original_quote": "能兴云雨",
+      "claim_scope": "symbolic_interpretation",
+      "independence_group": "DPM_S04_241316",
+      "precheck_status": "ai_prechecked",
+      "review_note": "AI已对照来源定位与短引文锚点；仍待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-003",
+      "source_id": "S04",
+      "source_span": "词条正文：象征意义句（网页无页码）",
+      "original_quote": "善变化",
+      "claim_scope": "symbolic_interpretation",
+      "independence_group": "DPM_S04_241316",
+      "precheck_status": "ai_prechecked",
+      "review_note": "AI已对照来源定位与短引文锚点；仍待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-004",
+      "source_id": "S04",
+      "source_span": "词条正文：象征意义句（网页无页码）",
+      "original_quote": "文章和耿介",
+      "claim_scope": "symbolic_interpretation",
+      "independence_group": "DPM_S04_241316",
+      "precheck_status": "ai_prechecked",
+      "review_note": "AI已对照来源定位与短引文锚点；仍待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-005",
+      "source_id": "S04",
+      "source_span": "词条正文：象征意义句（网页无页码）",
+      "original_quote": "威猛和忠孝",
+      "claim_scope": "symbolic_interpretation",
+      "independence_group": "DPM_S04_241316",
+      "precheck_status": "ai_prechecked",
+      "review_note": "AI已对照来源定位与短引文锚点；仍待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-006",
+      "source_id": "S04",
+      "source_span": "词条正文：象征意义句（网页无页码）",
+      "original_quote": "其文",
+      "claim_scope": "symbolic_interpretation",
+      "independence_group": "DPM_S04_241316",
+      "precheck_status": "ai_prechecked",
+      "review_note": "AI已对照来源定位与短引文锚点；仍待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-007",
+      "source_id": "S04",
+      "source_span": "词条正文：象征意义句（网页无页码）",
+      "original_quote": "炎上",
+      "claim_scope": "symbolic_interpretation",
+      "independence_group": "DPM_S04_241316",
+      "precheck_status": "ai_prechecked",
+      "review_note": "AI已对照来源定位与短引文锚点；仍待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-008",
+      "source_id": "S04",
+      "source_span": "词条正文：象征意义句（网页无页码）",
+      "original_quote": "洁白",
+      "claim_scope": "symbolic_interpretation",
+      "independence_group": "DPM_S04_241316",
+      "precheck_status": "ai_prechecked",
+      "review_note": "AI已对照来源定位与短引文锚点；仍待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-009",
+      "source_id": "S04",
+      "source_span": "词条正文：象征意义句（网页无页码）",
+      "original_quote": "滋养",
+      "claim_scope": "symbolic_interpretation",
+      "independence_group": "DPM_S04_241316",
+      "precheck_status": "ai_prechecked",
+      "review_note": "AI已对照来源定位与短引文锚点；仍待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-010",
+      "source_id": "S04",
+      "source_span": "词条正文：象征意义句（网页无页码）",
+      "original_quote": "能决断",
+      "claim_scope": "symbolic_interpretation",
+      "independence_group": "DPM_S04_241316",
+      "precheck_status": "ai_prechecked",
+      "review_note": "AI已对照来源定位与短引文锚点；仍待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-011",
+      "source_id": "S04",
+      "source_span": "词条正文：象征意义句（网页无页码）",
+      "original_quote": "善恶相背",
+      "claim_scope": "symbolic_interpretation",
+      "independence_group": "DPM_S04_241316",
+      "precheck_status": "ai_prechecked",
+      "review_note": "AI已对照来源定位与短引文锚点；仍待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-012",
+      "source_id": "S04",
+      "source_span": "词条正文：清代衣裳配置句（网页无页码）",
+      "original_quote": "在衣",
+      "claim_scope": "garment_or_rank_overview",
+      "independence_group": "DPM_S04_241316",
+      "precheck_status": "ai_prechecked",
+      "review_note": "AI已对照来源定位与短引文锚点；仍待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-013",
+      "source_id": "S04",
+      "source_span": "词条正文：清代衣裳配置句（网页无页码）",
+      "original_quote": "在裳",
+      "claim_scope": "garment_or_rank_overview",
+      "independence_group": "DPM_S04_241316",
+      "precheck_status": "ai_prechecked",
+      "review_note": "AI已对照来源定位与短引文锚点；仍待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-014",
+      "source_id": "S04",
+      "source_span": "词条正文：等级使用说明句（网页无页码）",
+      "original_quote": "九章、七章、五章、三章",
+      "claim_scope": "garment_or_rank_overview",
+      "independence_group": "DPM_S04_241316",
+      "precheck_status": "ai_prechecked",
+      "review_note": "AI已对照来源定位与短引文锚点；仍待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-015",
+      "source_id": "S04",
+      "source_span": "词条正文：开头的起源说明句（网页无页码）",
+      "original_quote": "舜禹时代",
+      "claim_scope": "source_attributed_origin",
+      "independence_group": "DPM_S04_241316",
+      "precheck_status": "ai_prechecked",
+      "review_note": "AI已对照来源定位与短引文锚点；仍待项目提交者人工终审。"
+    }
+  ],
+  "relation_mapping": [
+    {
+      "candidate_id": "CAND-S04-001",
+      "relation_ids": "R013;R014;R015",
+      "merge_action": "复用既有关系",
+      "note": "日、月、星辰共用照临昭明解释。"
+    },
+    {
+      "candidate_id": "CAND-S04-002",
+      "relation_ids": "R105",
+      "merge_action": "候选新增关系",
+      "note": "山—能兴云雨。"
+    },
+    {
+      "candidate_id": "CAND-S04-003",
+      "relation_ids": "R106",
+      "merge_action": "候选新增关系",
+      "note": "龙—善变化。"
+    },
+    {
+      "candidate_id": "CAND-S04-004",
+      "relation_ids": "R107",
+      "merge_action": "候选新增关系",
+      "note": "华虫—文章和耿介。"
+    },
+    {
+      "candidate_id": "CAND-S04-005",
+      "relation_ids": "R019",
+      "merge_action": "复用既有关系",
+      "note": "宗彝—威猛和忠孝。"
+    },
+    {
+      "candidate_id": "CAND-S04-006",
+      "relation_ids": "R108",
+      "merge_action": "候选新增关系",
+      "note": "藻—文。"
+    },
+    {
+      "candidate_id": "CAND-S04-007",
+      "relation_ids": "R109",
+      "merge_action": "候选新增关系",
+      "note": "火—炎上。"
+    },
+    {
+      "candidate_id": "CAND-S04-008",
+      "relation_ids": "R110",
+      "merge_action": "候选新增关系",
+      "note": "粉—洁白。"
+    },
+    {
+      "candidate_id": "CAND-S04-009",
+      "relation_ids": "R111",
+      "merge_action": "候选新增关系",
+      "note": "米—滋养。"
+    },
+    {
+      "candidate_id": "CAND-S04-010",
+      "relation_ids": "R023",
+      "merge_action": "复用既有关系",
+      "note": "黼—能决断。"
+    },
+    {
+      "candidate_id": "CAND-S04-011",
+      "relation_ids": "R112",
+      "merge_action": "候选新增关系",
+      "note": "黻—善恶相背。"
+    },
+    {
+      "candidate_id": "CAND-S04-012",
+      "relation_ids": "R113",
+      "merge_action": "候选新增关系",
+      "note": "清代衣裳配置概述：在衣。"
+    },
+    {
+      "candidate_id": "CAND-S04-013",
+      "relation_ids": "R114",
+      "merge_action": "候选新增关系",
+      "note": "清代衣裳配置概述：在裳。"
+    },
+    {
+      "candidate_id": "CAND-S04-014",
+      "relation_ids": "R115",
+      "merge_action": "候选新增关系",
+      "note": "等级用章概述；不补写官阶映射。"
+    },
+    {
+      "candidate_id": "CAND-S04-015",
+      "relation_ids": "R116",
+      "merge_action": "候选新增关系",
+      "note": "起源叙述仅作为馆方表述。"
+    }
+  ],
+  "proposed_entities": [
+    {
+      "id": "MEAN11",
+      "label": "能兴云雨",
+      "type": "象征概念",
+      "category": "",
+      "period": "",
+      "description": "山的S04原文解释；不扩展为泽被万物。",
+      "visual_form": "",
+      "symbolic_meaning": "",
+      "source_ids": [
+        "S04"
+      ],
+      "source_titles": [
+        "十二章"
+      ],
+      "evidence_status": "AI预审；待人工终审",
+      "notes": "候选节点，不是正式知识库实体。"
+    },
+    {
+      "id": "MEAN12",
+      "label": "善变化",
+      "type": "象征概念",
+      "category": "",
+      "period": "",
+      "description": "龙的S04原文解释；不扩展为显王者之德。",
+      "visual_form": "",
+      "symbolic_meaning": "",
+      "source_ids": [
+        "S04"
+      ],
+      "source_titles": [
+        "十二章"
+      ],
+      "evidence_status": "AI预审；待人工终审",
+      "notes": "候选节点，不是正式知识库实体。"
+    },
+    {
+      "id": "MEAN13",
+      "label": "文章和耿介",
+      "type": "象征概念",
+      "category": "",
+      "period": "",
+      "description": "华虫的S04原文解释；不额外加入文明。",
+      "visual_form": "",
+      "symbolic_meaning": "",
+      "source_ids": [
+        "S04"
+      ],
+      "source_titles": [
+        "十二章"
+      ],
+      "evidence_status": "AI预审；待人工终审",
+      "notes": "候选节点，不是正式知识库实体。"
+    },
+    {
+      "id": "MEAN14",
+      "label": "文",
+      "type": "象征概念",
+      "category": "",
+      "period": "",
+      "description": "藻的S04原文解释；清洁、文德日新需另据来源。",
+      "visual_form": "",
+      "symbolic_meaning": "",
+      "source_ids": [
+        "S04"
+      ],
+      "source_titles": [
+        "十二章"
+      ],
+      "evidence_status": "AI预审；待人工终审",
+      "notes": "候选节点，不是正式知识库实体。"
+    },
+    {
+      "id": "MEAN15",
+      "label": "炎上",
+      "type": "象征概念",
+      "category": "",
+      "period": "",
+      "description": "火的S04原文解释。",
+      "visual_form": "",
+      "symbolic_meaning": "",
+      "source_ids": [
+        "S04"
+      ],
+      "source_titles": [
+        "十二章"
+      ],
+      "evidence_status": "AI预审；待人工终审",
+      "notes": "候选节点，不是正式知识库实体。"
+    },
+    {
+      "id": "MEAN16",
+      "label": "善恶相背",
+      "type": "象征概念",
+      "category": "",
+      "period": "",
+      "description": "黻的S04原文解释；不直接改写为背恶向善。",
+      "visual_form": "",
+      "symbolic_meaning": "",
+      "source_ids": [
+        "S04"
+      ],
+      "source_titles": [
+        "十二章"
+      ],
+      "evidence_status": "AI预审；待人工终审",
+      "notes": "候选节点，不是正式知识库实体。"
+    },
+    {
+      "id": "MEAN17",
+      "label": "洁白",
+      "type": "象征概念",
+      "category": "",
+      "period": "",
+      "description": "粉米中“粉”的解释。",
+      "visual_form": "",
+      "symbolic_meaning": "",
+      "source_ids": [
+        "S04"
+      ],
+      "source_titles": [
+        "十二章"
+      ],
+      "evidence_status": "AI预审；待人工终审",
+      "notes": "候选节点，不是正式知识库实体。"
+    },
+    {
+      "id": "MEAN18",
+      "label": "滋养",
+      "type": "象征概念",
+      "category": "",
+      "period": "",
+      "description": "粉米中“米”的解释。",
+      "visual_form": "",
+      "symbolic_meaning": "",
+      "source_ids": [
+        "S04"
+      ],
+      "source_titles": [
+        "十二章"
+      ],
+      "evidence_status": "AI预审；待人工终审",
+      "notes": "候选节点，不是正式知识库实体。"
+    },
+    {
+      "id": "HIER01",
+      "label": "按等级使用不同章数",
+      "type": "研究问题",
+      "category": "来源表述",
+      "period": "",
+      "description": "只记录九、七、五、三章的等级概述，不补写身份映射。",
+      "visual_form": "",
+      "symbolic_meaning": "",
+      "source_ids": [
+        "S04"
+      ],
+      "source_titles": [
+        "十二章"
+      ],
+      "evidence_status": "AI预审；待人工终审",
+      "notes": "候选节点，不是正式知识库实体。"
+    },
+    {
+      "id": "ORIGIN01",
+      "label": "十二章起源的传说性叙述",
+      "type": "研究问题",
+      "category": "来源表述",
+      "period": "",
+      "description": "只记录馆方对传说中舜禹时代的表述，不断言实际起源年代。",
+      "visual_form": "",
+      "symbolic_meaning": "",
+      "source_ids": [
+        "S04"
+      ],
+      "source_titles": [
+        "十二章"
+      ],
+      "evidence_status": "AI预审；待人工终审",
+      "notes": "候选节点，不是正式知识库实体。"
+    }
+  ],
+  "proposed_relations": [
+    {
+      "id": "R105",
+      "source": "M004",
+      "label": "象征/寓意",
+      "target": "MEAN11",
+      "statement": "山的象征意义：能兴云雨。",
+      "candidate_id": "CAND-S04-002",
+      "claim_type": "馆方解释",
+      "source_ids": [
+        "S04"
+      ],
+      "review_status": "ai_prechecked",
+      "notes": "S04单一来源候选；待人工终审，不得脱离原文限定外推。"
+    },
+    {
+      "id": "R106",
+      "source": "M005",
+      "label": "象征/寓意",
+      "target": "MEAN12",
+      "statement": "龙的象征意义：善变化。",
+      "candidate_id": "CAND-S04-003",
+      "claim_type": "馆方解释",
+      "source_ids": [
+        "S04"
+      ],
+      "review_status": "ai_prechecked",
+      "notes": "S04单一来源候选；待人工终审，不得脱离原文限定外推。"
+    },
+    {
+      "id": "R107",
+      "source": "M006",
+      "label": "象征/寓意",
+      "target": "MEAN13",
+      "statement": "华虫的象征意义：文章和耿介。",
+      "candidate_id": "CAND-S04-004",
+      "claim_type": "馆方解释",
+      "source_ids": [
+        "S04"
+      ],
+      "review_status": "ai_prechecked",
+      "notes": "S04单一来源候选；待人工终审，不得脱离原文限定外推。"
+    },
+    {
+      "id": "R108",
+      "source": "M008",
+      "label": "象征/寓意",
+      "target": "MEAN14",
+      "statement": "藻的象征意义：文。",
+      "candidate_id": "CAND-S04-006",
+      "claim_type": "馆方解释",
+      "source_ids": [
+        "S04"
+      ],
+      "review_status": "ai_prechecked",
+      "notes": "S04单一来源候选；待人工终审，不得脱离原文限定外推。"
+    },
+    {
+      "id": "R109",
+      "source": "M009",
+      "label": "象征/寓意",
+      "target": "MEAN15",
+      "statement": "火的象征意义：炎上。",
+      "candidate_id": "CAND-S04-007",
+      "claim_type": "馆方解释",
+      "source_ids": [
+        "S04"
+      ],
+      "review_status": "ai_prechecked",
+      "notes": "S04单一来源候选；待人工终审，不得脱离原文限定外推。"
+    },
+    {
+      "id": "R110",
+      "source": "M010",
+      "label": "象征/寓意",
+      "target": "MEAN17",
+      "statement": "粉的象征意义：洁白。",
+      "candidate_id": "CAND-S04-008",
+      "claim_type": "馆方解释",
+      "source_ids": [
+        "S04"
+      ],
+      "review_status": "ai_prechecked",
+      "notes": "S04单一来源候选；待人工终审，不得脱离原文限定外推。"
+    },
+    {
+      "id": "R111",
+      "source": "M010",
+      "label": "象征/寓意",
+      "target": "MEAN18",
+      "statement": "米的象征意义：滋养。",
+      "candidate_id": "CAND-S04-009",
+      "claim_type": "馆方解释",
+      "source_ids": [
+        "S04"
+      ],
+      "review_status": "ai_prechecked",
+      "notes": "S04单一来源候选；待人工终审，不得脱离原文限定外推。"
+    },
+    {
+      "id": "R112",
+      "source": "M012",
+      "label": "象征/寓意",
+      "target": "MEAN16",
+      "statement": "黻的象征意义：善恶相背。",
+      "candidate_id": "CAND-S04-011",
+      "claim_type": "馆方解释",
+      "source_ids": [
+        "S04"
+      ],
+      "review_status": "ai_prechecked",
+      "notes": "S04单一来源候选；待人工终审，不得脱离原文限定外推。"
+    },
+    {
+      "id": "R113",
+      "source": "PER07",
+      "label": "清代衣裳配置概述",
+      "target": "GAR05",
+      "statement": "S04词条概述清代章纹配置时提及“在衣”。",
+      "candidate_id": "CAND-S04-012",
+      "claim_type": "馆方概述",
+      "source_ids": [
+        "S04"
+      ],
+      "review_status": "ai_prechecked",
+      "notes": "S04单一来源候选；待人工终审，不得脱离原文限定外推。"
+    },
+    {
+      "id": "R114",
+      "source": "PER07",
+      "label": "清代衣裳配置概述",
+      "target": "GAR06",
+      "statement": "S04词条概述清代章纹配置时提及“在裳”。",
+      "candidate_id": "CAND-S04-013",
+      "claim_type": "馆方概述",
+      "source_ids": [
+        "S04"
+      ],
+      "review_status": "ai_prechecked",
+      "notes": "S04单一来源候选；待人工终审，不得脱离原文限定外推。"
+    },
+    {
+      "id": "R115",
+      "source": "SRC04",
+      "label": "馆方概述",
+      "target": "HIER01",
+      "statement": "S04词条指出帝王以下公卿、诸侯、品官大臣依等级可用九章、七章、五章、三章不等。",
+      "candidate_id": "CAND-S04-014",
+      "claim_type": "馆方概述",
+      "source_ids": [
+        "S04"
+      ],
+      "review_status": "ai_prechecked",
+      "notes": "S04单一来源候选；待人工终审，不得脱离原文限定外推。"
+    },
+    {
+      "id": "R116",
+      "source": "SRC04",
+      "label": "馆方概述",
+      "target": "ORIGIN01",
+      "statement": "S04词条将十二章起源概述为始于传说中的舜禹时代。",
+      "candidate_id": "CAND-S04-015",
+      "claim_type": "馆方概述",
+      "source_ids": [
+        "S04"
+      ],
+      "review_status": "ai_prechecked",
+      "notes": "S04单一来源候选；待人工终审，不得脱离原文限定外推。"
+    }
+  ],
+  "ai_precheck_log": [
+    {
+      "candidate_id": "CAND-S04-001",
+      "source_id": "S04",
+      "precheck_status": "ai_prechecked",
+      "reviewer": "GPT-6.2（AI预审，非人工终审）",
+      "reviewed_at": "2026-12-08T07:06:00Z",
+      "note": "已对照S04对应正文定位及短引文锚点；等待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-002",
+      "source_id": "S04",
+      "precheck_status": "ai_prechecked",
+      "reviewer": "GPT-6.2（AI预审，非人工终审）",
+      "reviewed_at": "2026-12-08T07:06:00Z",
+      "note": "已对照S04对应正文定位及短引文锚点；等待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-003",
+      "source_id": "S04",
+      "precheck_status": "ai_prechecked",
+      "reviewer": "GPT-6.2（AI预审，非人工终审）",
+      "reviewed_at": "2026-12-08T07:06:00Z",
+      "note": "已对照S04对应正文定位及短引文锚点；等待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-004",
+      "source_id": "S04",
+      "precheck_status": "ai_prechecked",
+      "reviewer": "GPT-6.2（AI预审，非人工终审）",
+      "reviewed_at": "2026-12-08T07:06:00Z",
+      "note": "已对照S04对应正文定位及短引文锚点；等待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-005",
+      "source_id": "S04",
+      "precheck_status": "ai_prechecked",
+      "reviewer": "GPT-6.2（AI预审，非人工终审）",
+      "reviewed_at": "2026-12-08T07:06:00Z",
+      "note": "已对照S04对应正文定位及短引文锚点；等待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-006",
+      "source_id": "S04",
+      "precheck_status": "ai_prechecked",
+      "reviewer": "GPT-6.2（AI预审，非人工终审）",
+      "reviewed_at": "2026-12-08T07:06:00Z",
+      "note": "已对照S04对应正文定位及短引文锚点；等待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-007",
+      "source_id": "S04",
+      "precheck_status": "ai_prechecked",
+      "reviewer": "GPT-6.2（AI预审，非人工终审）",
+      "reviewed_at": "2026-12-08T07:06:00Z",
+      "note": "已对照S04对应正文定位及短引文锚点；等待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-008",
+      "source_id": "S04",
+      "precheck_status": "ai_prechecked",
+      "reviewer": "GPT-6.2（AI预审，非人工终审）",
+      "reviewed_at": "2026-12-08T07:06:00Z",
+      "note": "已对照S04对应正文定位及短引文锚点；等待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-009",
+      "source_id": "S04",
+      "precheck_status": "ai_prechecked",
+      "reviewer": "GPT-6.2（AI预审，非人工终审）",
+      "reviewed_at": "2026-12-08T07:06:00Z",
+      "note": "已对照S04对应正文定位及短引文锚点；等待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-010",
+      "source_id": "S04",
+      "precheck_status": "ai_prechecked",
+      "reviewer": "GPT-6.2（AI预审，非人工终审）",
+      "reviewed_at": "2026-12-08T07:06:00Z",
+      "note": "已对照S04对应正文定位及短引文锚点；等待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-011",
+      "source_id": "S04",
+      "precheck_status": "ai_prechecked",
+      "reviewer": "GPT-6.2（AI预审，非人工终审）",
+      "reviewed_at": "2026-12-08T07:06:00Z",
+      "note": "已对照S04对应正文定位及短引文锚点；等待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-012",
+      "source_id": "S04",
+      "precheck_status": "ai_prechecked",
+      "reviewer": "GPT-6.2（AI预审，非人工终审）",
+      "reviewed_at": "2026-12-08T07:06:00Z",
+      "note": "已对照S04对应正文定位及短引文锚点；等待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-013",
+      "source_id": "S04",
+      "precheck_status": "ai_prechecked",
+      "reviewer": "GPT-6.2（AI预审，非人工终审）",
+      "reviewed_at": "2026-12-08T07:06:00Z",
+      "note": "已对照S04对应正文定位及短引文锚点；等待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-014",
+      "source_id": "S04",
+      "precheck_status": "ai_prechecked",
+      "reviewer": "GPT-6.2（AI预审，非人工终审）",
+      "reviewed_at": "2026-12-08T07:06:00Z",
+      "note": "已对照S04对应正文定位及短引文锚点；等待项目提交者人工终审。"
+    },
+    {
+      "candidate_id": "CAND-S04-015",
+      "source_id": "S04",
+      "precheck_status": "ai_prechecked",
+      "reviewer": "GPT-6.2（AI预审，非人工终审）",
+      "reviewed_at": "2026-12-08T07:06:00Z",
+      "note": "已对照S04对应正文定位及短引文锚点；等待项目提交者人工终审。"
+    }
+  ],
+  "workflow_note": "候选已按KDS结构导入；AI预审完成，人工终审未完成。未将候选写入正式data/entities.csv或data/relations.csv。"
+}
