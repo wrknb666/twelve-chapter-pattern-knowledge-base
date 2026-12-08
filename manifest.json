@@ -7,7 +7,7 @@
   "configuration_records": 5,
   "core_motifs": 12,
   "generated_on": "2026-12-07",
-  "note": "KDS 0.1.0 已加入；claim/evidence 由现有关系记录展开，所有缺少逐条原文定位的证据均保持待核，不代表完成历史事实核验。",
+  "note": "KDS 0.1.0；S04真实文献蒸馏案例已完成AI预审，候选独立归档，等待人工终审后再正式合并。",
   "kds_version": "0.1.0",
   "claim_count": 104,
   "evidence_record_count": 274,
@@ -18,5 +18,24 @@
   "graph_json": "graphs/graph.json",
   "public_repository": true,
   "kds_updated_on": "2026-12-08",
-  "kds_ci_status": "passing"
+  "kds_ci_status": "passing",
+  "s04_experiment": {
+    "batch_id": "BATCH-S04-20261208-01",
+    "source_id": "S04",
+    "source_title": "十二章",
+    "accessed_date": "2026-12-08",
+    "candidate_count": 15,
+    "ai_prechecked_count": 15,
+    "human_final_review": "pending",
+    "proposed_new_entity_count": 10,
+    "proposed_new_relation_count": 12,
+    "preview_graph_nodes": 86,
+    "preview_graph_edges": 116,
+    "canonical_graph_nodes": 76,
+    "canonical_graph_edges": 104,
+    "status": "ai_prechecked_waiting_human_signoff",
+    "bundle": "processing/experiments/S04_case_bundle.json",
+    "report": "processing/experiments/S04_case_report.md",
+    "preview_graph": "graphs/s04_candidate_preview.html"
+  }
 }
