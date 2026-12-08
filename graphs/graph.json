@@ -3,8 +3,8 @@
   "generated_by": "KDS 0.1.0",
   "notice": "边的存在表示知识库登记了该关系，不等于关系已完成逐条证据核验。",
   "counts": {
-    "nodes": 76,
-    "edges": 104
+    "nodes": 81,
+    "edges": 111
   },
   "nodes": [
     {
@@ -1550,6 +1550,96 @@
       ],
       "evidence_status": "故宫学刊专题研究正文支持",
       "notes": "来源未在该句中列出八章与四章的具体纹样分配，不在本库擅自推断。"
+    },
+    {
+      "id": "MEAN17",
+      "label": "洁白",
+      "type": "象征概念",
+      "category": "",
+      "period": "",
+      "description": "粉米中的粉象征洁白",
+      "visual_form": "",
+      "symbolic_meaning": "",
+      "source_ids": [
+        "S04"
+      ],
+      "source_titles": [
+        "十二章"
+      ],
+      "evidence_status": "馆方词条已定位",
+      "notes": "依据 S04，保留馆方表述边界。"
+    },
+    {
+      "id": "MEAN18",
+      "label": "滋养",
+      "type": "象征概念",
+      "category": "",
+      "period": "",
+      "description": "粉米中的米象征滋养",
+      "visual_form": "",
+      "symbolic_meaning": "",
+      "source_ids": [
+        "S04"
+      ],
+      "source_titles": [
+        "十二章"
+      ],
+      "evidence_status": "馆方词条已定位",
+      "notes": "依据 S04，保留馆方表述边界。"
+    },
+    {
+      "id": "MEAN16",
+      "label": "善恶相背",
+      "type": "象征概念",
+      "category": "",
+      "period": "",
+      "description": "故宫词条对黻的解释，与其他来源的解释并列。",
+      "visual_form": "",
+      "symbolic_meaning": "",
+      "source_ids": [
+        "S04"
+      ],
+      "source_titles": [
+        "十二章"
+      ],
+      "evidence_status": "馆方词条已定位",
+      "notes": "依据 S04，保留馆方表述边界。"
+    },
+    {
+      "id": "HIER01",
+      "label": "按等级使用不同章数",
+      "type": "馆方解释",
+      "category": "",
+      "period": "",
+      "description": "馆方概述帝王以下可依等级用九、七、五、三章，具体身份与章数的对应需另考。",
+      "visual_form": "",
+      "symbolic_meaning": "",
+      "source_ids": [
+        "S04"
+      ],
+      "source_titles": [
+        "十二章"
+      ],
+      "evidence_status": "馆方词条已定位",
+      "notes": "依据 S04，保留馆方表述边界。"
+    },
+    {
+      "id": "ORIGIN01",
+      "label": "十二章起源的传说性叙述",
+      "type": "馆方解释",
+      "category": "",
+      "period": "",
+      "description": "馆方将十二章起源追溯到传说中的舜禹时代，并列出《尚书·益稷》相关记载。",
+      "visual_form": "",
+      "symbolic_meaning": "",
+      "source_ids": [
+        "S04"
+      ],
+      "source_titles": [
+        "十二章"
+      ],
+      "evidence_status": "馆方词条已定位",
+      "notes": "依据 S04，保留馆方表述边界。"
     }
   ],
   "edges": [
@@ -1961,7 +2051,6 @@
       "source_ids": [
         "S01",
         "S03",
-        "S04",
         "S05"
       ],
       "review_status": "pending_review",
@@ -3178,6 +3267,104 @@
       ],
       "review_status": "pending_review",
       "notes": "仅记录来源明确给出的章数，不推断未列出的具体章纹分配。"
+    },
+    {
+      "id": "R105",
+      "source": "M010",
+      "target": "MEAN17",
+      "label": "象征/寓意",
+      "statement": "粉米中的粉象征洁白。",
+      "claim_type": "馆方/文献解释",
+      "confidence_label": "较高",
+      "source_ids": [
+        "S04"
+      ],
+      "review_status": "approved",
+      "notes": "仅表示故宫博物院词条的表述。"
+    },
+    {
+      "id": "R106",
+      "source": "M010",
+      "target": "MEAN18",
+      "label": "象征/寓意",
+      "statement": "粉米中的米象征滋养。",
+      "claim_type": "馆方/文献解释",
+      "confidence_label": "较高",
+      "source_ids": [
+        "S04"
+      ],
+      "review_status": "approved",
+      "notes": "仅表示故宫博物院词条的表述。"
+    },
+    {
+      "id": "R107",
+      "source": "M012",
+      "target": "MEAN16",
+      "label": "象征/寓意",
+      "statement": "故宫词条解释黻章为善恶相背。",
+      "claim_type": "馆方/文献解释",
+      "confidence_label": "较高",
+      "source_ids": [
+        "S04"
+      ],
+      "review_status": "approved",
+      "notes": "仅表示故宫博物院词条的表述。"
+    },
+    {
+      "id": "R108",
+      "source": "PER07",
+      "target": "GAR05",
+      "label": "清代衣裳配置概述",
+      "statement": "故宫词条概述清代一般以日、月、星辰、山、龙、华虫、黼、黻配置于衣。",
+      "claim_type": "馆方/文献解释",
+      "confidence_label": "较高",
+      "source_ids": [
+        "S04"
+      ],
+      "review_status": "approved",
+      "notes": "仅表示故宫博物院词条的表述。"
+    },
+    {
+      "id": "R109",
+      "source": "PER07",
+      "target": "GAR06",
+      "label": "清代衣裳配置概述",
+      "statement": "故宫词条概述清代一般以宗彝、藻、火、粉米配置于裳。",
+      "claim_type": "馆方/文献解释",
+      "confidence_label": "较高",
+      "source_ids": [
+        "S04"
+      ],
+      "review_status": "approved",
+      "notes": "仅表示故宫博物院词条的表述。"
+    },
+    {
+      "id": "R110",
+      "source": "SRC04",
+      "target": "HIER01",
+      "label": "馆方概述",
+      "statement": "馆方概述帝王以下可依等级用九、七、五、三章，具体身份与章数的对应需另考。",
+      "claim_type": "馆方/文献解释",
+      "confidence_label": "较高",
+      "source_ids": [
+        "S04"
+      ],
+      "review_status": "approved",
+      "notes": "仅表示故宫博物院词条的表述。"
+    },
+    {
+      "id": "R111",
+      "source": "SRC04",
+      "target": "ORIGIN01",
+      "label": "馆方概述",
+      "statement": "馆方将十二章起源追溯到传说中的舜禹时代，并列出《尚书·益稷》相关记载。",
+      "claim_type": "馆方/文献解释",
+      "confidence_label": "较高",
+      "source_ids": [
+        "S04"
+      ],
+      "review_status": "approved",
+      "notes": "仅表示故宫博物院词条的表述。"
     }
   ]
 }

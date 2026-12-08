@@ -6,8 +6,8 @@
 
 ## 数据规模
 - 来源条目：16
-- 知识实体：76
-- 关系三元组：104
+- 知识实体：81
+- 关系三元组：111
 - 核心纹样：12
 - 历史阶段：8
 - 历史配置记录：5
@@ -63,19 +63,15 @@ python -m kds graph
 5. 按 `kds/prompts/review_claim.md` 人工核验，再用 `python -m kds review` 记录审核决定。
 6. 人工确认后才将内容合并进正式实体/关系表，并重新校验和生成图谱。
 
-### 新增审核数据
+### 审核数据
+- `data/claims.csv`：111 条关系对应的知识陈述。
+- `data/evidence.csv`：280 条来源关联证据，其中 17 条已核对，263 条待核。
+- `kds/docs/kds_system_manual.md` 和 `kds/docs/kds_data_model.md`：操作手册与字段说明。
 
-- `data/claims.csv`：将现有 104 条关系陈述转为待审核工作项。
-- `data/evidence.csv`：274 条 claim—source 证据关联记录。由于原关系表未提供逐条引文和精确定位，全部保持待核状态，不伪造引文或页码。
-- `graphs/graph.html`：自包含交互式知识图谱。
-- `kds/docs/kds_system_manual.md`：完整操作手册。
-- `kds/docs/kds_data_model.md`：数据字段与证据审核边界。
+严格证据门禁 `python -m kds validate --strict-evidence` 会报告仍待核的证据。
 
-严格证据门禁：`python -m kds validate --strict-evidence`。在待核证据全部完成前，该命令应报告未通过。
+## S04 真实文献蒸馏实验
 
+S04 的 15 条候选已按 2026 年 12 月 8 日用户批准的终审清单合并。正式知识库登记 16 项来源、81 个实体、111 条关系、111 条知识陈述、5 条历史配置和 280 条证据记录，其中 17 条 S04 证据已按词条正文定位并核对，263 条既有记录保留待核。正式图谱为 81 个节点、111 条边。审核决定及入库关系见 processing/review_log.csv。
 
-## S04真实文献蒸馏实验
-
-已基于故宫博物院S04《十二章》词条完成第一轮AI预审案例：15条候选、10个拟新增实体、12条拟新增关系。实验报告见 `processing/experiments/S04_case_report.md`；完整提示包、候选批次、证据锚点和关系映射见 `processing/experiments/S04_case_bundle.json`；交互式候选图谱见 `graphs/s04_candidate_preview.html`。
-
-**审核边界：** 本轮候选状态为 `pending_human_review`，AI预审记录为 `ai_prechecked`，尚未获得人工终审。正式主图谱保持76个节点、104条关系；候选预览图为86个节点、116条关系。候选不得在人工批准前合并进正式数据表。
+山、龙、华虫、藻、火复用既有关系并限定 S04 的支持范围。粉和米分别记录寓意；黻的馆方解释与既有解释并列。清代衣裳记录保留“一般”的限定，起源保留传说性质。初轮候选预览为 86 节点、116 条边，归档于 `graphs/s04_candidate_preview.html`。实验过程见 [S04 实验记录](processing/experiments/S04_case_report.md)，正式图谱见 [graph.html](graphs/graph.html)。

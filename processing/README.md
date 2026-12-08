@@ -11,6 +11,6 @@
 
 - `experiments/S04_case_bundle.json`：来源元数据、提示包、15条候选、证据定位、关系映射和AI预审记录。
 - `experiments/S04_case_report.md`：实验报告。
-- `candidates.jsonl`：15条候选，均保持 `pending_human_review`。
+- `candidates.jsonl`：15 条候选，均经批准并已关联正式关系。
 - `ai_precheck_log.csv`：AI预审记录；不等同于人工审核日志。
-- `graphs/s04_candidate_preview.*`：候选图谱预览。人工批准前不并入正式主图谱。
+- `graphs/s04_candidate_preview.*`：初轮 AI 候选图谱预览归档。人工终审后的正式图谱见 `graphs/graph.html`。
